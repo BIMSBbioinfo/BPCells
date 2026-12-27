@@ -21,10 +21,14 @@ setClass("IterableFragments")
 # when an operation is actively ready to run
 setGeneric("iterate_fragments", function(x) standardGeneric("iterate_fragments"))
 
-# Provide a short description of the IterableFragments, used for
-# pretty-printing pipelines.
-# Returns a vector of strings, each of which describes one step of the
-# transformation pipeline
+#' Short description of an IterableFragments or IterableMatrix
+#'
+#' Provide a short description of the IterableFragments, used for
+#' pretty-printing pipelines.
+#' Returns a vector of strings, each of which describes one step of the
+#' transformation pipeline
+#' @param x IterableFragments or IterableMatrix object
+#' @export
 setGeneric("short_description", function(x) standardGeneric("short_description"))
 setMethod("short_description", "IterableFragments", function(x) {
   character(0)
